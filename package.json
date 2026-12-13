@@ -1,0 +1,28 @@
+{
+  "name": "cnab-boleto-validator",
+  "version": "1.0.0",
+  "description": "Validação de arquivos CNAB 240 (FEBRABAN) e de boletos bancários (linha digitável e código de barras), com testes unitários, data-driven e property-based",
+  "type": "module",
+  "bin": {
+    "cnab-validate": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "validate": "tsx src/cli.ts",
+    "gerar-exemplo": "tsx scripts/gerar-exemplo.ts"
+  },
+  "keywords": ["cnab", "cnab240", "febraban", "boleto", "linha-digitavel", "qa", "testes"],
+  "author": "Pâmela Munhoz",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "fast-check": "^4.11.0",
+    "tsx": "^4.23.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}
